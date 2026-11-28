@@ -33,7 +33,7 @@ steps:
       version: 20.x
 
   - task: Npm@1
-    displayName: Build and test the Wait task (npm run package)
+    displayName: Build and test the Wait task
     inputs:
       command: custom
       workingDir: $(TaskDirectory)
