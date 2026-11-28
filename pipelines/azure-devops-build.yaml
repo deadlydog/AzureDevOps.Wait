@@ -1,7 +1,7 @@
 # Builds the Wait extension and publishes the VSIX file as a build artifact.
 # Mirrors the classic build pipeline (definition 21), with the Pester step replaced by the TypeScript build and tests.
 
-name: 1.2.$(Rev:r)
+name: 2.0.$(Rev:r)
 
 trigger:
   batch: true

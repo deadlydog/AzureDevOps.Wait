@@ -1,8 +1,7 @@
 # Wait Azure DevOps Extension
 
 This [Azure DevOps (i.e. TFS) extension][ExtensionInAzureDevOpsMarketplaceUrl] provides a task that can be used to pause the Build or Release pipeline for the specified amount of time.
-
-The task is written in TypeScript and runs on Node.js, so it works on *Windows*, *Linux*, and *macOS* agents.
+Works on Windows, Linux, and Mac agents.
 
 If you find this extension useful, please [rate and review it][ExtensionRatingAndReviewInAzureDevOpsMarketplaceUrl].
 
