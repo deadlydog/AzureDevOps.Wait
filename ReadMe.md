@@ -1,12 +1,11 @@
 # Wait Azure DevOps Extension
 
 This [Azure DevOps (i.e. TFS) extension][ExtensionInAzureDevOpsMarketplaceUrl] provides a task that can be used to pause the Build or Release pipeline for the specified amount of time.
-
-**Note:** This extension currently only supports *Windows* agents, but there are plans to also support Linux and Mac agents in the future.
+It works on Windows, Linux, and Mac agents.
 
 If you find this extension useful, please [rate and review it][ExtensionRatingAndReviewInAzureDevOpsMarketplaceUrl].
 
-Current build status: [![Build Status](https://dev.azure.com/deadlydog/OpenSource/_apis/build/status/AzureDevOps.Wait?branchName=master)](https://dev.azure.com/deadlydog/OpenSource/_build/latest?definitionId=21&branchName=master)
+Current build status: [![Build Status](https://dev.azure.com/deadlydog/OpenSource/_apis/build/status/AzureDevOps.Wait?branchName=master)](https://dev.azure.com/deadlydog/OpenSource/_build/latest?definitionId=34&branchName=master)
 [![Deployment Status](https://vsrm.dev.azure.com/deadlydog/_apis/public/Release/badge/baf297a4-1582-49bd-b9ca-6d38492faafa/3/3)](https://dev.azure.com/deadlydog/OpenSource/_release?definitionId=3)
 
 ## Usage
